@@ -1,0 +1,28 @@
+{
+  "expo": {
+    "name": "Acai App",
+    "slug": "acai-expo-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "newArchEnabled": true,
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#7B2CBF"
+    },
+    "updates": {
+      "fallbackToCacheTimeout": 0
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.acaiapp.mobile"
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
