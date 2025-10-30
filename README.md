@@ -82,11 +82,7 @@ copy .env.example .env
 Edite o arquivo `.env` com suas credenciais do MongoDB Atlas:
 ```env
 PORT=3335
-DB_USER=seu_usuario
-DB_PASS=@sua_senha
-DB_NAME=acai_db
-DB_CLUSTER1=@cluster0.xxxxx.mongodb.net
-DB_CLUSTER2=retryWrites=true&w=majority
+DB_STRING = "STRING MONGODB"
 ```
 
 4. **Popular banco de dados:**
