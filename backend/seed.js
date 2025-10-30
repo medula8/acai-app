@@ -54,8 +54,8 @@ const INITIAL_PRODUCTS = [
 ];
 
 async function seedDatabase() {
-    const { DB_USER, DB_PASS, DB_NAME, DB_CLUSTER1, DB_CLUSTER2 } = process.env;
-    const uri = `mongodb+srv://${DB_USER}:${DB_PASS}${DB_CLUSTER1}/${DB_NAME}?${DB_CLUSTER2}`;
+    const { DB_STRING} = process.env;
+    const uri = `${DB_STRING}`;
 
     try {
         await mongoose.connect(uri);

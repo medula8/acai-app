@@ -18,9 +18,7 @@ copy .env.example .env
 
 # ⚠️ IMPORTANTE: Edite o arquivo .env com suas credenciais do MongoDB Atlas
 # Abra o arquivo .env e preencha:
-#   DB_USER=seu_usuario
-#   DB_PASS=@sua_senha
-#   DB_CLUSTER1=@cluster0.xxxxx.mongodb.net
+#   DB_STRING = String mongodb
 ```
 
 ### 2️⃣ Popular Banco de Dados

@@ -8,7 +8,7 @@
  */
 
 // Altere para o IP da sua máquina se estiver testando em dispositivo físico
-const API_URL = 'http://localhost:3335';
+const API_URL = 'http://10.0.2.2:3335';
 
 export const config = {
     apiUrl: API_URL,
